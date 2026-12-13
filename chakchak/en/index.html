@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Snap Clump Privacy Policy</title>
-<meta name="description" content="뽑뽑 앱 개인정보처리방침 — 회원가입 없음, 기록·코인은 기기에만 저장, Google AdMob 광고.">
+<meta name="description" content="Snap Clump privacy policy: no account, game data stored on your phone, ads by Google AdMob.">
 <style>
   :root { --bg:#ffffff; --fg:#1c1c1e; --muted:#6b6b70; --line:#e5e5ea; --accent:#111113; --card:#f4f4f5; --card-line:#e4e4e7; }
   @media (prefers-color-scheme: dark) {
@@ -41,8 +41,8 @@
 <div class="wrap">
   <header>
     <h1>Snap Clump Privacy Policy</h1>
-    <div class="date">Effective: October 29, 2026 (previous: October 10, 2026)</div>
-    <nav class="docs"><a href="../support/">Support</a> <a href="../">한국어</a></nav>
+    <div class="date">Effective: December 21, 2026 (previous: <a href="../2026-10-29/en/">October 29, 2026</a>)</div>
+    <nav class="docs"><a href="../support/">Support</a> <a href="../">한국어</a> <a href="../ja/">日本語</a></nav>
     <p class="intro">Snap Clump (착착: 자석블록퍼즐, "the app") is a casual game where you drag a magnet cluster to snap and pop same-color blocks. It is run by RiceCookey ("we"). The app works without an account.</p>
   </header>
 
@@ -50,10 +50,11 @@
     <h2>At a glance</h2>
     <ul>
       <li><span>🙅</span><span><strong>No sign-up or login.</strong> We don't ask for your name, phone number or email.</span></li>
-      <li><span>📱</span><span>Scores, coins, upgrades, skins, items, check-in and missions, workshop and settings are stored <strong>only on your phone</strong>.</span></li>
-      <li><span>🏆</span><span><strong>After your first game you join the ranking automatically.</strong> A nickname the app makes up at random (for example SnappyFox27) and your best score are shown; you can change the nickname or remove your record on the ranking screen.</span></li>
+      <li><span>📱</span><span>Coins, upgrades, skins, items, check-in and missions, settings and the like are stored <strong>only on your phone</strong>.</span></li>
+      <li><span>🏆</span><span><strong>After your first game you join the ranking automatically.</strong> A nickname the app makes up at random (for example SnappyFox27), your level and your scores are shown; you can change the nickname or remove your record on the ranking screen.</span></li>
       <li><span>📊</span><span>We receive <strong>anonymous usage statistics (Google Analytics for Firebase)</strong> to improve the game. They don't include your name or contact details.</span></li>
-      <li><span>📣</span><span>You see <strong>rewarded ads</strong> when you choose them (Continue, 2x coins…) and occasional <strong>interstitial ads (Google AdMob)</strong> between runs.</span></li>
+      <li><span>📣</span><span>The app shows <strong>ads (Google AdMob)</strong>: banners on the play screen and some other screens, full-screen ads at breaks such as after a level-up, and rewarded ads you choose to watch.</span></li>
+      <li><span>🔔</span><span><strong>Notifications are sent only if you allow them.</strong></span></li>
       <li><span>💳</span><span><strong>In-app purchases are handled by the App Store / Google Play.</strong> We never receive your card details.</span></li>
       <li><span>🗑️</span><span><strong>Deleting the app</strong> deletes everything stored on your device.</span></li>
     </ul>
@@ -63,11 +64,12 @@
   <div class="tablewrap"><table>
     <thead><tr><th>Type</th><th>Items</th><th>Purpose</th><th>Where</th></tr></thead>
     <tbody>
-      <tr><td>Game data</td><td>Best score, coins, upgrade levels, owned and selected skins, item counts, check-in and mission progress, workshop parts, number of runs, settings, ad consent choice</td><td>Saving your progress</td><td>Your device (not sent to us)</td></tr>
-      <tr><td>Usage statistics (Google Analytics for Firebase)</td><td>App instance ID, game events (run start/end with score and wave, item use, ads watched, skins unlocked, type of product bought), device model, OS and app version, country (approximate location)</td><td>Tuning difficulty and economy, finding problems, improving the game</td><td>Google servers (section 3)</td></tr>
-      <tr><td>Ranking (Cloud Firestore, Firebase anonymous sign-in)</td><td>Nickname (made up at random by the app, or the one you change it to), best score, this week's best, anonymous user ID, platform (iOS/Android), update time. For reports: the reported ID and nickname, and the reporter's anonymous ID</td><td>Showing the ranking, handling reports of inappropriate nicknames</td><td>Google servers (nicknames and scores are visible to other players)</td></tr>
+      <tr><td>Game data</td><td>Best score, level and XP, coins, upgrade levels, owned and selected skins, item counts, check-in and mission progress, number of runs, a run in progress, settings, ad consent choice</td><td>Saving your progress</td><td>Your device (not sent to us, except what the ranking shows)</td></tr>
+      <tr><td>Usage statistics (Google Analytics for Firebase)</td><td>App instance ID, game events (run start/end with score, level, item use, ads shown and watched, skins unlocked, type of product bought), notification and ad settings, device model, OS and app version, country (approximate location)</td><td>Tuning difficulty and economy, finding problems, improving the game</td><td>Google servers (section 3)</td></tr>
+      <tr><td>Ranking (Cloud Firestore, Firebase anonymous sign-in)</td><td>Nickname (made up at random by the app, or the one you change it to), level, this week's XP, best score, this week's best, anonymous user ID, platform (iOS/Android), update time. For reports: the reported ID and nickname, and the reporter's anonymous ID</td><td>Showing the ranking, handling reports of inappropriate nicknames</td><td>Google servers (nicknames, levels and scores are visible to other players)</td></tr>
+      <tr><td>Notifications (Firebase Cloud Messaging)</td><td>Registration token used to deliver notifications, display language (only if you allow notifications)</td><td>News about events and updates</td><td>Google servers (on iOS, also Apple's notification service)</td></tr>
       <tr><td>Remote settings (Firebase Remote Config)</td><td>App instance ID, app version</td><td>Adjusting game numbers such as ad spacing without an update</td><td>Google servers</td></tr>
-      <tr><td>Ads (collected by Google AdMob)</td><td>Advertising ID (Android ad ID; iOS IDFA if you allow it), device, OS and app info, IP address, ad views and clicks</td><td>Showing rewarded and interstitial ads, measuring ads, preventing fraud</td><td>Google servers</td></tr>
+      <tr><td>Ads (collected by Google AdMob)</td><td>Advertising ID (Android ad ID; iOS IDFA if you allow it), device, OS and app info, IP address, ad views and clicks</td><td>Showing ads, measuring ads, preventing fraud</td><td>Google servers</td></tr>
       <tr><td>Purchases (handled by Apple / Google)</td><td>Product bought and transaction confirmation (we never receive card or bank details)</td><td>Delivering and restoring purchases</td><td>Apple / Google; the result is saved on your device</td></tr>
     </tbody>
   </table></div>
@@ -78,35 +80,40 @@
     <li>Game data on your device is deleted when you <strong>delete the app</strong>.</li>
     <li>Usage statistics are kept and deleted according to the Google Analytics data retention setting.</li>
     <li>Your ranking record is deleted right away when you tap <strong>Remove me</strong> on the ranking screen. We may hide inappropriate nicknames after reviewing a report.</li>
+    <li>You can turn notifications off at any time in the app's Settings &gt; Notifications or in your device settings.</li>
     <li>We don't keep any other personal information.</li>
   </ul>
 
   <h2>3. Service providers and international transfers</h2>
-  <p>We don't sell personal information. Information is transferred abroad for statistics, ads and payments:</p>
+  <p>We don't sell personal information. Information is transferred abroad for statistics, the ranking, notifications, ads and payments:</p>
   <div class="tablewrap"><table>
     <thead><tr><th>Recipient (country)</th><th>Purpose</th><th>Items</th><th>When / how</th><th>Retention</th></tr></thead>
     <tbody>
-      <tr><td>Google LLC (USA)<br><a href="https://support.google.com/policies">support.google.com/policies</a></td><td>Usage statistics (Firebase Analytics), ranking (Cloud Firestore, anonymous sign-in), remote settings (Remote Config), ads (AdMob), ad consent, Google Play billing</td><td>Statistics, ranking, remote settings, ads and purchase items in section 1</td><td>Sent over the network while you use the app</td><td>Per Google's privacy policy</td></tr>
-      <tr><td>Apple Inc. (USA)</td><td>App Store payments</td><td>Purchase items in section 1</td><td>When you make a purchase</td><td>Per Apple's privacy policy</td></tr>
+      <tr><td>Google LLC (USA)<br><a href="https://support.google.com/policies">support.google.com/policies</a></td><td>Usage statistics (Firebase Analytics), ranking (Cloud Firestore, anonymous sign-in), notifications (Cloud Messaging), remote settings (Remote Config), ads (AdMob), ad consent, Google Play billing</td><td>Statistics, ranking, notification, remote settings, ads and purchase items in section 1</td><td>Sent over the network while you use the app</td><td>Per Google's privacy policy</td></tr>
+      <tr><td>Apple Inc. (USA)</td><td>App Store payments, delivering notifications on iOS</td><td>Purchase and notification items in section 1</td><td>When you make a purchase or a notification is sent</td><td>Per Apple's privacy policy</td></tr>
     </tbody>
   </table></div>
   <p>If you don't want this, you can stop using and delete the app, reset or delete your advertising ID, or turn off personalized ads in your device settings.</p>
 
   <h2>4. Ads and tracking</h2>
   <ul>
-    <li>Rewarded ads play <strong>only when you tap to watch one</strong>. Interstitial ads appear occasionally after a run, never in your first two runs.</li>
-    <li>After your first run, Google's consent form (in regions that require it) and the iOS <strong>App Tracking Transparency</strong> prompt may appear. You can play the same if you decline, and change it later in the app's Settings &gt; Ad privacy or in your device's Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+    <li><strong>Banner ads</strong> appear on the play screen, in the shop and in the ranking.</li>
+    <li><strong>Full-screen ads</strong> appear at breaks in play, such as after a level-up.</li>
+    <li><strong>Rewarded ads</strong> play only when you tap to watch one.</li>
+    <li>On iOS, the <strong>App Tracking Transparency</strong> prompt appears the first time you open the app. In regions that require it, Google's consent form also appears after your first run. You can play the same if you decline, and change it later in the app's Settings &gt; Ad privacy or in your device's Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
     <li>Google AdMob uses advertising IDs and device and app info to choose and measure ads: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
-    <li>Buying Remove Ads turns off interstitial ads. Rewarded ads stay optional.</li>
+    <li>Buying Remove Ads or the Premium Pack turns off banner and full-screen ads. Rewarded ads stay optional.</li>
   </ul>
 
   <h2>5. Permissions</h2>
   <div class="tablewrap"><table>
     <thead><tr><th>Permission</th><th>Used for</th><th>Required</th></tr></thead>
     <tbody>
-      <tr><td>Internet</td><td>Ads, usage statistics, remote settings, purchases</td><td>Yes</td></tr>
+      <tr><td>Internet</td><td>Ads, usage statistics, ranking, remote settings, purchases</td><td>Yes</td></tr>
       <tr><td>Advertising ID (Android)</td><td>Showing and measuring ads</td><td>Yes (can be deleted in settings)</td></tr>
       <tr><td>Billing (Android Google Play Billing)</td><td>In-app purchases</td><td>Yes</td></tr>
+      <tr><td>Notifications</td><td>Check-in rewards, events and other news</td><td>Optional</td></tr>
+      <tr><td>Run at startup (Android)</td><td>Bringing back scheduled notifications after the phone restarts</td><td>Yes</td></tr>
       <tr><td>Tracking (iOS ATT)</td><td>Personalized ads</td><td>Optional</td></tr>
     </tbody>
   </table></div>
@@ -114,13 +121,13 @@
 
   <h2>6. Your rights</h2>
   <ul>
-    <li>Deleting the app removes the game data on your device. Purchases can be restored with the same store account in the app's Settings &gt; Restore purchases.</li>
+    <li>Deleting the app removes the game data on your device. Remove Ads and skins you bought can be restored with the same store account in the app's Settings &gt; Restore purchases. Items that are used up can't be restored.</li>
     <li>Requests about statistics and ads can go to Google, and about payments to the store. For anything else, email us and we'll reply promptly.</li>
   </ul>
 
   <h2>7. Ranking and nicknames</h2>
   <ul>
-    <li>If you have no nickname, the app gives you a randomly made-up one when your first game ends and puts it on the ranking with your best score. It contains nothing that identifies you, and once you tap Remove me it is not added again.</li>
+    <li>If you have no nickname, the app gives you a randomly made-up one when your first game ends and puts it on the ranking with your level and scores. It contains nothing that identifies you, and once you tap Remove me it is not added again.</li>
     <li>Nicknames are 2–12 characters; slurs and impersonation aren't allowed. Long-press a name or tap ⋯ to report or hide a player.</li>
     <li>We review reported nicknames and hide them from the ranking. Please don't put personal information (real name, contact details) in your nickname.</li>
   </ul>
@@ -131,7 +138,7 @@
   <h2>9. Security</h2>
   <ul>
     <li>Data on your device is kept in the app's private storage, which other apps can't read.</li>
-    <li>Statistics, ads and payments use encrypted connections (HTTPS).</li>
+    <li>Statistics, the ranking, ads and payments use encrypted connections (HTTPS).</li>
   </ul>
 
   <h2>10. Contact</h2>
@@ -143,7 +150,7 @@
   <h2>11. Changes</h2>
   <p>If this policy changes, we'll announce it in the app and on this page 7 days before it takes effect (30 days for changes that are less favorable to you).</p>
 
-  <footer>Effective: October 29, 2026 · Snap Clump · RiceCookey · <a href="../../">Policies</a></footer>
+  <footer>Effective: December 21, 2026 · Snap Clump · RiceCookey · <a href="../../">Policies</a></footer>
 </div>
 </body>
 </html>
